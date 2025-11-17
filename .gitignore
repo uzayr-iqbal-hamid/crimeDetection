@@ -1,0 +1,38 @@
+# OS trash
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+
+# Databases
+*.db
+
+# ML models / checkpoints
+*.safetensors
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+
+# Uploads / generated media
+Backend/uploads/
+uploads/
+
+# Logs
+*.log
+
+# Node / Next
+node_modules/
+.next/
+dist/
+out/
